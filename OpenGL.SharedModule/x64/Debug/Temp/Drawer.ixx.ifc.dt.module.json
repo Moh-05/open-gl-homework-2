@@ -1,0 +1,26 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "C:\\Users\\Moh\\Desktop\\GLProject\\OpenGL.SharedModule\\x64\\Debug\\Temp\\Drawer.obj",
+            "outputs": [
+                "C:\\Users\\Moh\\Desktop\\GLProject\\OpenGL.SharedModule\\x64\\Debug\\Temp\\Drawer.ixx.ifc.dt.module.json",
+                "C:\\Users\\Moh\\Desktop\\GLProject\\OpenGL.SharedModule\\x64\\Debug\\Temp\\Drawer.ixx.ifc.dt.d.json",
+                "C:\\Users\\Moh\\Desktop\\GLProject\\OpenGL.SharedModule\\x64\\Debug\\Temp\\Drawer.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "Drawer",
+                    "source-path": "c:\\users\\moh\\desktop\\glproject\\opengl.sharedmodule\\src\\abstraction\\drawer.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "OpenGlShape"
+                }
+            ]
+        }
+    ]
+}
